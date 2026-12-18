@@ -1,0 +1,65 @@
+{
+  "rid": "08debcf5b68b4f23b65a0ade07ff4fcd",
+  "uid": "alice",
+  "sid": "slow",
+  "question": "длинный ответ о правилах загрузки файлов Team",
+  "answer": null,
+  "status": "cancelled",
+  "trace": {
+    "rid": "08debcf5b68b4f23b65a0ade07ff4fcd",
+    "ttft": 0.02557,
+    "index": "minilm-384-ch320-v2",
+    "tools": [
+      {
+        "arg": "длинный ответ о правилах загрузки файлов team",
+        "name": "search_knowledge",
+        "result": [
+          {
+            "v": 1,
+            "id": "version_history",
+            "body": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "kind": "manual",
+            "chunk": 0,
+            "scope": "public",
+            "score": 0.5559898638446203,
+            "tenant": null
+          }
+        ],
+        "seconds": 0.00802
+      }
+    ],
+    "status": "cancelled",
+    "context": {
+      "docs": {
+        "[version_history v1]": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору."
+      },
+      "memory": [],
+      "history": []
+    },
+    "filters": {
+      "role": "user",
+      "status": "current",
+      "tenant": "aurora"
+    },
+    "seconds": 0.02596,
+    "version": "baseline",
+    "filtered": [],
+    "revision": "1580aeb8dec6",
+    "llm_calls": [
+      {
+        "http": 200,
+        "ttft": 0.01252,
+        "model": "qwen2.5-0.5b-instruct-q4_k_m",
+        "retry": 0,
+        "prompt": "v3",
+        "status": "cancelled",
+        "seconds": 0.01292,
+        "max_tokens": 56,
+        "temperature": 0
+      }
+    ],
+    "cost_reason": "local CPU"
+  },
+  "started": "2026-12-18T20:00:58.158024+00:00",
+  "idem": null
+}

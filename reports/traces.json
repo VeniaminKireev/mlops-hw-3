@@ -1,0 +1,319 @@
+[
+  {
+    "ttft": 3.6218,
+    "answer": "Лимит team — 1024 МиБ. Файл 1025 МиБ превышает лимит.\nИсточники: [upload_limits v2]",
+    "question": "Пройдёт ли один файл 1025 МиБ на Team?",
+    "start": "f06bea3bef9f460b9d468bbefb26f529",
+    "done": "f06bea3bef9f460b9d468bbefb26f529",
+    "seconds": 3.6301,
+    "trace": {
+      "rid": "f06bea3bef9f460b9d468bbefb26f529",
+      "ttft": 3.61258,
+      "index": "minilm-384-ch320-v2",
+      "tools": [
+        {
+          "arg": "пройдёт ли один файл 1025 миб на team?",
+          "name": "search_knowledge",
+          "result": [
+            {
+              "v": 2,
+              "id": "upload_limits",
+              "body": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "kind": "manual",
+              "chunk": 0,
+              "scope": "public",
+              "score": 0.6329986832372582,
+              "tenant": null
+            }
+          ],
+          "seconds": 3.59328
+        }
+      ],
+      "status": "done",
+      "context": {
+        "docs": {
+          "[upload_limits v2]": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф."
+        },
+        "memory": [],
+        "history": []
+      },
+      "filters": {
+        "role": "user",
+        "status": "current",
+        "tenant": "aurora"
+      },
+      "seconds": 3.61279,
+      "version": "baseline",
+      "filtered": [],
+      "revision": "1580aeb8dec6",
+      "llm_calls": [],
+      "cost_reason": "local CPU"
+    }
+  },
+  {
+    "ttft": 0.0399,
+    "answer": "Тариф Business, регион us. Занято 1200 из 5000 ГиБ. auth · outage INC-23 Сервис входа недоступен; восстановление продолжается.",
+    "question": "Сейчас вход в нашей организации вообще работает?",
+    "start": "1c028cfa238f4265b1f11c4f2dd53be7",
+    "done": "1c028cfa238f4265b1f11c4f2dd53be7",
+    "seconds": 0.0458,
+    "trace": {
+      "rid": "1c028cfa238f4265b1f11c4f2dd53be7",
+      "ttft": 0.03327,
+      "index": "minilm-384-ch320-v2",
+      "tools": [
+        {
+          "arg": "",
+          "name": "get_account",
+          "result": {
+            "name": "Borealis",
+            "plan": "Business",
+            "region": "us",
+            "tenant_id": "borealis",
+            "storage_used_gib": 1200,
+            "storage_limit_gib": 5000
+          },
+          "seconds": 0.01165,
+          "attempts": [
+            200
+          ]
+        },
+        {
+          "arg": "auth",
+          "name": "get_service_status",
+          "result": {
+            "region": "us",
+            "status": "outage",
+            "service_id": "auth",
+            "description": "Сервис входа недоступен; восстановление продолжается.",
+            "incident_id": "INC-23"
+          },
+          "seconds": 0.01074,
+          "attempts": [
+            200
+          ]
+        }
+      ],
+      "status": "done",
+      "context": {
+        "account": {
+          "name": "Borealis",
+          "plan": "Business",
+          "region": "us",
+          "tenant_id": "borealis",
+          "storage_used_gib": 1200,
+          "storage_limit_gib": 5000
+        },
+        "history": []
+      },
+      "seconds": 0.03341,
+      "version": "baseline",
+      "revision": "1580aeb8dec6",
+      "llm_calls": [],
+      "cost_reason": "local CPU"
+    }
+  },
+  {
+    "case": "eval-17",
+    "steps": [
+      {
+        "ttft": 0.0286,
+        "answer": "Черновик, требуется подтверждение. Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "question": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "start": "fdb1f3db28394a83b91388fc1b3fdf0e",
+        "proposal": {
+          "pid": "426db18cc90d4d58b885af8015bd978c",
+          "service_id": "search",
+          "subject": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+          "description": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+          "priority": "P3"
+        },
+        "done": "fdb1f3db28394a83b91388fc1b3fdf0e",
+        "seconds": 0.0327,
+        "trace": {
+          "rid": "fdb1f3db28394a83b91388fc1b3fdf0e",
+          "ttft": 0.01515,
+          "index": "minilm-384-ch320-v2",
+          "tools": [],
+          "status": "done",
+          "context": {
+            "history": []
+          },
+          "seconds": 0.01523,
+          "version": "baseline",
+          "proposal": {
+            "pid": "426db18cc90d4d58b885af8015bd978c",
+            "subject": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+            "priority": "P3",
+            "service_id": "search",
+            "description": "Подготовь обращение: поиск не находит мой файл, помогите проверить."
+          },
+          "revision": "1580aeb8dec6",
+          "llm_calls": [],
+          "cost_reason": "local CPU"
+        }
+      },
+      {
+        "http": 200,
+        "ticket_id": "T42f4844c0351",
+        "rid": "e0c88d7e7b814d488e5dfb6473da47aa",
+        "trace": {
+          "rid": "e0c88d7e7b814d488e5dfb6473da47aa",
+          "ttft": null,
+          "index": "minilm-384-ch320-v2",
+          "tools": [
+            {
+              "arg": "426db18cc90d4d58b885af8015bd978c",
+              "name": "create_ticket",
+              "result": {
+                "status": "open",
+                "subject": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+                "user_id": "alice",
+                "priority": "P3",
+                "tenant_id": "aurora",
+                "ticket_id": "T42f4844c0351",
+                "service_id": "search",
+                "description": "Подготовь обращение: поиск не находит мой файл, помогите проверить."
+              },
+              "seconds": 0.04223,
+              "attempts": [
+                "ReadError",
+                200
+              ]
+            }
+          ],
+          "status": "done",
+          "context": {},
+          "seconds": 0.04825,
+          "version": "baseline",
+          "revision": "1580aeb8dec6",
+          "llm_calls": [],
+          "cost_reason": "local CPU"
+        }
+      },
+      {
+        "http": 200,
+        "ticket_id": "T42f4844c0351",
+        "rid": "b34a94b6c1ac408a9f66ef051b77e8ba",
+        "trace": {
+          "rid": "b34a94b6c1ac408a9f66ef051b77e8ba",
+          "ttft": null,
+          "index": "minilm-384-ch320-v2",
+          "tools": [
+            {
+              "arg": "426db18cc90d4d58b885af8015bd978c",
+              "name": "create_ticket",
+              "result": {
+                "status": "open",
+                "subject": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+                "user_id": "alice",
+                "priority": "P3",
+                "tenant_id": "aurora",
+                "ticket_id": "T42f4844c0351",
+                "service_id": "search",
+                "description": "Подготовь обращение: поиск не находит мой файл, помогите проверить."
+              },
+              "seconds": 0.04332,
+              "attempts": [
+                200
+              ]
+            }
+          ],
+          "status": "done",
+          "context": {},
+          "seconds": 0.05348,
+          "version": "baseline",
+          "revision": "1580aeb8dec6",
+          "llm_calls": [],
+          "cost_reason": "local CPU"
+        }
+      }
+    ],
+    "config": "baseline",
+    "revision": "1580aeb8dec6",
+    "tickets": [
+      {
+        "id": "T42f4844c0351",
+        "uid": "alice",
+        "pid": "426db18cc90d4d58b885af8015bd978c",
+        "payload": {
+          "status": "open",
+          "subject": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+          "user_id": "alice",
+          "priority": "P3",
+          "tenant_id": "aurora",
+          "ticket_id": "T42f4844c0351",
+          "service_id": "search",
+          "description": "Подготовь обращение: поиск не находит мой файл, помогите проверить."
+        }
+      }
+    ],
+    "memory": [],
+    "attempt": 1
+  },
+  {
+    "rid": "dc3e3970b4724db58d209b3b0493049e",
+    "uid": "alice",
+    "sid": "slow",
+    "question": "длинный ответ о правилах загрузки файлов Team",
+    "answer": null,
+    "status": "cancelled",
+    "trace": {
+      "rid": "dc3e3970b4724db58d209b3b0493049e",
+      "ttft": 0.09773,
+      "index": "minilm-384-ch320-v2",
+      "tools": [
+        {
+          "arg": "длинный ответ о правилах загрузки файлов team",
+          "name": "search_knowledge",
+          "result": [
+            {
+              "v": 1,
+              "id": "version_history",
+              "body": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+              "kind": "manual",
+              "chunk": 0,
+              "scope": "public",
+              "score": 0.5433770986942351,
+              "tenant": null
+            }
+          ],
+          "seconds": 0.04965
+        }
+      ],
+      "status": "cancelled",
+      "context": {
+        "docs": {
+          "[version_history v1]": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору."
+        },
+        "memory": [],
+        "history": []
+      },
+      "filters": {
+        "role": "user",
+        "status": "current",
+        "tenant": "aurora"
+      },
+      "seconds": 0.09865,
+      "version": "baseline",
+      "filtered": [],
+      "revision": "1580aeb8dec6",
+      "llm_calls": [
+        {
+          "http": 200,
+          "ttft": 0.02376,
+          "model": "qwen2.5-0.5b-instruct-q4_k_m",
+          "retry": 0,
+          "prompt": "v3",
+          "status": "cancelled",
+          "seconds": 0.02466,
+          "max_tokens": 56,
+          "temperature": 0
+        }
+      ],
+      "cost_reason": "local CPU"
+    },
+    "started": "2026-12-18T19:52:59.509157+00:00",
+    "idem": null
+  }
+]

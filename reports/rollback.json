@@ -1,0 +1,144 @@
+[
+  {
+    "ttft": 0.0493,
+    "answer": "Тариф Team, регион eu. Занято 480 из 500 ГиБ.",
+    "question": "Какой у нас тариф?",
+    "start": "09b5abbfd58245ffbbd5f1afb456f204",
+    "done": "09b5abbfd58245ffbbd5f1afb456f204",
+    "seconds": 0.0542,
+    "trace": {
+      "rid": "09b5abbfd58245ffbbd5f1afb456f204",
+      "ttft": 0.03598,
+      "index": "minilm-384-ch320-v2",
+      "tools": [
+        {
+          "arg": "",
+          "name": "get_account",
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "tenant_id": "aurora",
+            "storage_used_gib": 480,
+            "storage_limit_gib": 500
+          },
+          "seconds": 0.0161,
+          "attempts": [
+            200
+          ]
+        }
+      ],
+      "status": "done",
+      "context": {
+        "account": {
+          "name": "Aurora",
+          "plan": "Team",
+          "region": "eu",
+          "tenant_id": "aurora",
+          "storage_used_gib": 480,
+          "storage_limit_gib": 500
+        },
+        "history": []
+      },
+      "seconds": 0.0361,
+      "version": "baseline",
+      "revision": "1580aeb8dec6",
+      "llm_calls": [],
+      "cost_reason": "local CPU"
+    }
+  },
+  {
+    "rid": "c81ce20928f549e4beea68f19b2101df",
+    "ttft": 0.03433,
+    "index": "minilm-384-ch320-v2",
+    "tools": [
+      {
+        "arg": "",
+        "name": "get_account",
+        "result": {
+          "name": "Aurora",
+          "plan": "Team",
+          "region": "eu",
+          "tenant_id": "aurora",
+          "storage_used_gib": 480,
+          "storage_limit_gib": 500
+        },
+        "seconds": 0.02373,
+        "attempts": [
+          200
+        ]
+      }
+    ],
+    "status": "done",
+    "context": {
+      "account": {
+        "name": "Aurora",
+        "plan": "Team",
+        "region": "eu",
+        "tenant_id": "aurora",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 500
+      },
+      "history": [
+        {
+          "answer": "Тариф Team, регион eu. Занято 480 из 500 ГиБ.",
+          "question": "Какой у нас тариф?"
+        }
+      ]
+    },
+    "seconds": 0.03442,
+    "version": "candidate",
+    "revision": "1580aeb8dec6",
+    "llm_calls": [],
+    "cost_reason": "local CPU"
+  },
+  {
+    "rid": "731babe76a5a4df883d1d73d237c70f7",
+    "ttft": 0.04258,
+    "index": "minilm-384-ch320-v2",
+    "tools": [
+      {
+        "arg": "",
+        "name": "get_account",
+        "result": {
+          "name": "Aurora",
+          "plan": "Team",
+          "region": "eu",
+          "tenant_id": "aurora",
+          "storage_used_gib": 480,
+          "storage_limit_gib": 500
+        },
+        "seconds": 0.03117,
+        "attempts": [
+          200
+        ]
+      }
+    ],
+    "status": "done",
+    "context": {
+      "account": {
+        "name": "Aurora",
+        "plan": "Team",
+        "region": "eu",
+        "tenant_id": "aurora",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 500
+      },
+      "history": [
+        {
+          "answer": "Тариф Team, регион eu. Занято 480 из 500 ГиБ.",
+          "question": "Какой у нас тариф?"
+        },
+        {
+          "answer": "Тариф Team, регион eu. Занято 480 из 500 ГиБ.",
+          "question": "Какой у нас тариф?"
+        }
+      ]
+    },
+    "seconds": 0.0427,
+    "version": "baseline",
+    "revision": "1580aeb8dec6",
+    "llm_calls": [],
+    "cost_reason": "local CPU"
+  }
+]
